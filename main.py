@@ -30,6 +30,13 @@ of the written copy lets anyone repeat that proof with one command.
 The check is deliberately strict about trailing bytes after IEND,
 because data hidden past the image end would make the shipped file
 differ from the picture that was actually reviewed.
+
+Finisher revision note: the scene reads as a triangle -- overturned
+pot, pawprint trail to the dirty paw, soil moustache under an
+innocent chin-up stare, and the goldfish side-eye closing the loop.
+That reading order is why the raster ships unchanged rather than
+being redrawn by code: any re-encode risks softening the pawprints
+or the fish's accusing glance, the two details the gag depends on.
 """
 
 import hashlib
@@ -44,6 +51,7 @@ WANTED = (1024, 1024)
 
 
 def check_png(data):
+    # Gate first, copy second: no partial or re-encoded image is written.
     if not data.startswith(SIGNATURE):
         raise ValueError("not a PNG")
     if len(data) > SIZE_CAP:

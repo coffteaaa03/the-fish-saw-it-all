@@ -40,6 +40,9 @@ moustache and the innocent chin-up stare -- and finally to the goldfish,
 whose side-eye says everything the cat will not. Each stop answers one
 question: what happened, who did it, and who saw it. Even at 128px, cat,
 pot, pawprints, and fishbowl still tell that story before any detail does.
+The title counts what the picture shows -- seven pawprints, one soil
+moustache -- so the words and the image agree, and the fish, the only
+witness, is trapped in its bowl and cannot testify for either side.
 
 ---
 
